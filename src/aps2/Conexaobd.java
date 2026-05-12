@@ -16,7 +16,7 @@ public class Conexaobd {
         try {
             return DriverManager.getConnection(URL, USUARIO, SENHA);
         } catch (SQLException e) {
-            throw new RuntimeException("Erro na conexão: " + e.getMessage(), e);
+            throw new RuntimeException("Erro na conexao: " + e.getMessage(), e);
         }
     }
 }
